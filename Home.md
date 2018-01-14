@@ -1,10 +1,10 @@
 ### Welcome to the ilaro machines wiki!
 
-cartesian 3d printer
+[cartesian 3d printer]
 
-delta 3d printer
+[delta 3d printer]
 
-cnc 
+[cnc]
 
-dlp printer
+[dlp printer]
 
