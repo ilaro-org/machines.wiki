@@ -12,11 +12,11 @@ GCODE REF
 [reprap gcode list](http://reprap.org/wiki/G-code)
 
 STANDARD PRE and POST GCODE ROUTINES
-'''
+```
 G28 ; home
  ; preheat
 G21 ; mm
-'''
+```
  
 KINEMATICS
  Cartesian
