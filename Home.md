@@ -5,3 +5,10 @@
 [cnc](https://github.com/ilaro-org/machines/wiki/cnc)
 
 [dlp printer]
+
+
+workshop:
+c/bolivia 239 2 1
+barcelona
+
++34 636504893
