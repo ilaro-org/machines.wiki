@@ -6,7 +6,7 @@
  * height (re)calibration
 
 ### Slicer Config
-
+[manuals](https://github.com/ilaro-org/Calypso/tree/master/manuals)
 
 ### Customization parts
 [end effector](https://github.com/ilaro-org/Calypso/blob/master/sources/stl/endeffector_V2.STL)
