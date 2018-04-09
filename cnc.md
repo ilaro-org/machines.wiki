@@ -4,7 +4,7 @@
 imagen
 
 ### CAM USE
-[solidcam]()
+[solidcam](404)
 
 ### GCODE REF
 [linuxcnc gcode list](http://linuxcnc.org/docs/html/gcode/g-code.html)
