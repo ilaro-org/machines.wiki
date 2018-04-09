@@ -8,7 +8,7 @@
  * [Delta](https://github.com/ilaro-org/machines/wiki/delta-kinematics)
 
 ### TOOLPATH GENERATION
- * [g-code ref] (https://github.com/ilaro-org/machines/wiki/3d-printer-g-code-reference)
+ * [gcode ref] (https://github.com/ilaro-org/machines/wiki/3d-printer-g-code-reference)
  * [slicing software](https://github.com/ilaro-org/machines/wiki/3d-printer-slicing-software)
  * [toolpath crafting]()
 
