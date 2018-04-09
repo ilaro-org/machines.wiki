@@ -2,43 +2,15 @@
 
 ### DATAFLOW - TOOLCHAIN
 ![alt text](https://github.com/ilaro-org/machines/blob/master/wiki%20assets/3dprintingtoolchain.png?raw=true)
-
-### SLICER USE
-[simplify 3d manual](https://www.simplify3d.com/wp-content/uploads/2015/06/S3D-Quick-Start-Guide-v3.pdf)
-
-[more videos](https://www.simplify3d.com/support/videos/)
-
-### GCODE REF
-[reprap gcode list](http://reprap.org/wiki/G-code)
-
-### STANDARD GCODE ROUTINES
-PRE
-```
-G28 ; home all axes
-
-M104 S[extruder0_temperature] ; async
-M140 S[bed0_temperature] ; async
-M109 S[extruder0_temperature] ; sync
-M190 S[bed0_temperature] ; sync
-```
-
-POST
-```
-G28
-
-M104 S0 ; turn off extruder
-M140 S0 ; turn off bed
-M84 ; disable motors
-```
-
-COLD
-```
-M302 S0 ; allow cold extrude
-```
  
 ### KINEMATICS
  * [Cartesian](https://github.com/ilaro-org/machines/wiki/cartesian-kinematics)
  * [Delta](https://github.com/ilaro-org/machines/wiki/delta-kinematics)
+
+### TOOLPATH GENERATION
+ * [https://github.com/ilaro-org/machines/wiki/3d-printer-g-code-reference] (g-code ref)
+ * [](slicing software)
+ * [](toolpath crafting)
 
 ### PROSTPROCESSING
 [acetone vapour on abs](https://hackaday.com/2013/03/23/smoothing-3d-prints-with-acetone-vapor/)
