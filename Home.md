@@ -5,10 +5,11 @@
 
 [dlp printer]
 
-### generative toolpath design
+### generative toolpath generic resources
+
 [grashopper-rhino resources](https://github.com/ilaro-org/machines/wiki/gh-resources)
 
-[examples](https://github.com/ilaro-org/machines/wiki/generative-toolpath-design)
+
 
 -------------------
 
