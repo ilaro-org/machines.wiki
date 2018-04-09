@@ -1,22 +1,16 @@
 ![alt text](https://github.com/ilaro-org/machines/blob/master/wiki%20assets/high-z.jpg?raw=true)
 
 ### DATAFLOW - TOOLCHAIN
-imagen
+![alt text](https://github.com/ilaro-org/machines/blob/master/wiki%20assets/cnctoolchain.png?raw=true)
 
-### CAM USE
-[solidcam](404)
+### TOOLPATH GENERATION
+ * [linuxcnc gcode list](http://linuxcnc.org/docs/html/gcode/g-code.html)
+ * [cam software](https://github.com/ilaro-org/machines/wiki/cnc-cam-software)
+ * [toolpath crafting]()
 
-### GCODE REF
-[linuxcnc gcode list](http://linuxcnc.org/docs/html/gcode/g-code.html)
-
-### STANDARD GCODE ROUTINES
-
-```
-G21 ; 
-```
-
-
-### Conventional vs Climb
+### PROSTPROCESSING
+ * sanding
+ * ...
 
 ### REFS
  * [Fablab wiki](https://wiki.fablabbcn.org/Category:Milling)
