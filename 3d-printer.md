@@ -10,7 +10,7 @@
 ### TOOLPATH GENERATION
  * [gcode ref](https://github.com/ilaro-org/machines/wiki/3d-printer-g-code-reference)
  * [slicing software](https://github.com/ilaro-org/machines/wiki/3d-printer-slicing-software)
- * [toolpath crafting](https://github.com/ilaro-org/machines/wiki/3d-porinter-toolpath-crafting)
+ * [toolpath crafting](https://github.com/ilaro-org/machines/wiki/3d-printer-toolpath-crafting)
 
 ### PROSTPROCESSING
  * FUSED MATERIALS
