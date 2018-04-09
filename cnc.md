@@ -6,7 +6,7 @@
 ### TOOLPATH GENERATION
  * [linuxcnc gcode list](http://linuxcnc.org/docs/html/gcode/g-code.html)
  * [cam software](https://github.com/ilaro-org/machines/wiki/cnc-cam-software)
- * [toolpath crafting]()
+ * [toolpath crafting](https://github.com/ilaro-org/machines/wiki/cnc-toolpath-crafting)
 
 ### PROSTPROCESSING
  * sanding
