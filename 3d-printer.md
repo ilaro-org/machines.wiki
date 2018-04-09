@@ -8,9 +8,9 @@
  * [Delta](https://github.com/ilaro-org/machines/wiki/delta-kinematics)
 
 ### TOOLPATH GENERATION
- * [https://github.com/ilaro-org/machines/wiki/3d-printer-g-code-reference] (g-code ref)
- * [](slicing software)
- * [](toolpath crafting)
+ * [g-code ref] (https://github.com/ilaro-org/machines/wiki/3d-printer-g-code-reference)
+ * [slicing software](https://github.com/ilaro-org/machines/wiki/3d-printer-slicing-software)
+ * [toolpath crafting]()
 
 ### PROSTPROCESSING
 [acetone vapour on abs](https://hackaday.com/2013/03/23/smoothing-3d-prints-with-acetone-vapor/)
