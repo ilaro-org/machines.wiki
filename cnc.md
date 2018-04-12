@@ -10,7 +10,7 @@
 
 ### AVAILABLE TOOLBITS
  * spheric 25mm diameter
- * connic 32mm diameter, 45 degree angle
+ * conic 32mm diameter, 45 degree angle
  * straight 2, 2.5, 4, 6, 8 mm (different lengths)
 
 ### POSTPROCESSING
