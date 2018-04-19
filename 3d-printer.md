@@ -3,6 +3,8 @@
 ### DATAFLOW - TOOLCHAIN
 ![alt text](https://github.com/ilaro-org/machines/blob/master/wiki%20assets/3dprintingtoolchain.png?raw=true)
  
+file extension: **.gcode**
+
 ### KINEMATICS
  * [Cartesian](https://github.com/ilaro-org/machines/wiki/cartesian-kinematics)
  * [Delta](https://github.com/ilaro-org/machines/wiki/delta-kinematics)
