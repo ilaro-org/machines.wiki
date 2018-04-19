@@ -3,6 +3,8 @@
 ### DATAFLOW - TOOLCHAIN
 ![alt text](https://github.com/ilaro-org/machines/blob/master/wiki%20assets/cnctoolchain.png?raw=true)
 
+file extension: **.ngc**
+
 ### TOOLPATH GENERATION
  * [linuxcnc gcode list](http://linuxcnc.org/docs/html/gcode/g-code.html)
  * [cam software](https://github.com/ilaro-org/machines/wiki/cnc-cam-software)
