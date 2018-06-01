@@ -26,6 +26,7 @@ file extension: **.gcode**
 ### REFS
  * [Lia](https://www.liaworks.com/theprojects/filament-sculptures/)
  * [Nervous systems](https://www.google.es/url?sa=t&rct=j&q=&esrc=s&source=web&cd=14&cad=rja&uact=8&ved=0ahUKEwjN6sPMzNnYAhULvBQKHU6LDn8QFghrMA0&url=https%3A%2F%2Fn-e-r-v-o-u-s.com%2F&usg=AOvVaw2dCWTfMXPEHnbNwxmtrv2N)
+ * [generative toolpaths with Processing](http://www.paulodowd.com/2015/11/textured-3d-printing-how-to-explore-it.html)
  * thingiverse
  * instructables
  * ...
