@@ -14,6 +14,10 @@ file extension: **.gcode**
  * [slicing software](https://github.com/ilaro-org/machines/wiki/3d-printer-slicing-software)
  * [toolpath crafting](https://github.com/ilaro-org/machines/wiki/3d-printer-toolpath-crafting)
 
+### PRINT FILE 
+
+### CERAMIC 3D PRINTING 
+
 ### PROSTPROCESSING
  * FUSED MATERIALS
  * sanding
