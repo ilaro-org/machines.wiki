@@ -1,4 +1,5 @@
 ![alt text](https://github.com/ilaro-org/machines/blob/master/wiki%20assets/witbox.png?raw=true)
+![](https://raw.githubusercontent.com/ilaro-org/machines/master/wiki%20assets/calypso-ilaro.jpg)
 
 ### DATAFLOW - TOOLCHAIN
 ![alt text](https://github.com/ilaro-org/machines/blob/master/wiki%20assets/3dprintingtoolchain.png?raw=true)
