@@ -15,14 +15,6 @@ file extension: **.gcode**
  * [toolpath crafting](https://github.com/ilaro-org/machines/wiki/3d-printer-toolpath-crafting)
 
 
-### PRINTING THE FILE 
-
-
-
-### CERAMIC 3D PRINTING 
-
-
-
 ### PROSTPROCESSING
  * FUSED MATERIALS
  * sanding
