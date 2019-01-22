@@ -15,7 +15,7 @@ file extension: **.gcode**
  * [toolpath crafting](https://github.com/ilaro-org/machines/wiki/3d-printer-toolpath-crafting)
 
 ### HOW TO
- * [3d printing] (Calypso/manuals/manual 3Dprinter.pdf) 
+ * [3d printing](https://github.com/ilaro-org/Calypso/blob/master/manuals/manual%203Dprinter.pdf) 
 
 ### PROSTPROCESSING
  * FUSED MATERIALS
