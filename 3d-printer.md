@@ -14,6 +14,8 @@ file extension: **.gcode**
  * [slicing software](https://github.com/ilaro-org/machines/wiki/3d-printer-slicing-software)
  * [toolpath crafting](https://github.com/ilaro-org/machines/wiki/3d-printer-toolpath-crafting)
 
+### HOW TO
+ * [3d printing] (Calypso/manuals/manual 3Dprinter.pdf) 
 
 ### PROSTPROCESSING
  * FUSED MATERIALS
