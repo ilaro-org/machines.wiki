@@ -15,6 +15,9 @@ file extension: **.ngc**
  * conic 32mm diameter, 45 degree angle
  * straight 2, 2.5, 4, 6, 8 mm (different lengths)
 
+### HOW TO
+ * [CNC](https://github.com/ilaro-org/Calypso/blob/master/manuals/manual%20cnc.pdf)
+
 ### POSTPROCESSING
  * sanding
  * material-dependent
