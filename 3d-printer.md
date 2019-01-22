@@ -16,6 +16,8 @@ file extension: **.gcode**
 
 ### HOW TO
  * [3d printing](https://github.com/ilaro-org/Calypso/blob/master/manuals/manual%203Dprinter.pdf) 
+ * [3d printing with clay](https://github.com/ilaro-org/Calypso/blob/master/manuals/manual%20Clayprinter.pdf)
+
 
 ### PROSTPROCESSING
  * FUSED MATERIALS
